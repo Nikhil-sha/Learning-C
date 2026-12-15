@@ -5,10 +5,12 @@ int main() {
 
   printf("Enter a number to calculate its factorial: ");
   scanf("%d", &n);
+  
+  int origNum = n;
 
   while(n > 0) {
     fact *= n;
     n--;
   };
-  printf("The factorial: %d", fact);
+  printf("The factorial of %d is %d", origNum, fact);
 }
